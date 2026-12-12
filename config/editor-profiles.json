@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "defaults": {
+    "indent_style": "space",
+    "indent_size": 2,
+    "trim_trailing_whitespace": true,
+    "insert_final_newline": true
+  },
+  "languages": {
+    "bash": {
+      "extensions": ["sh", "bash"],
+      "indent_style": "space",
+      "indent_size": 4,
+      "switch_case_indent": true
+    },
+    "python": {
+      "extensions": ["py"],
+      "indent_size": 4,
+      "max_line_length": 88
+    },
+    "go": {
+      "extensions": ["go"],
+      "indent_style": "tab",
+      "indent_size": 4
+    },
+    "rust": {
+      "extensions": ["rs"],
+      "indent_size": 4,
+      "max_line_length": 100
+    },
+    "json": {
+      "extensions": ["json"],
+      "indent_size": 2
+    },
+    "yaml": {
+      "extensions": ["yml", "yaml"],
+      "indent_size": 2
+    },
+    "markdown": {
+      "extensions": ["md", "markdown"],
+      "trim_trailing_whitespace": false
+    },
+    "nginx": {
+      "extensions": ["conf", "log"],
+      "indent_size": 4,
+      "trim_trailing_whitespace": false
+    }
+  },
+  "exceptions": [
+    {
+      "glob": "Makefile",
+      "indent_style": "tab"
+    },
+    {
+      "glob": "*.mk",
+      "indent_style": "tab"
+    }
+  ]
+}
